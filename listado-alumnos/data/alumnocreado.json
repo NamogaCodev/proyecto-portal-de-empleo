@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "message": "Alumno agregado correctamente",
+  "alumno": {
+      "id": 47,
+      "nombre": "Messi",
+      "apellidos": "Paradinha",
+      "mail": "lapulga@gmail.com",
+      "direccion": "Calle campiña virgen 5, Jaen",
+      "foto": "m10.jpg",
+      "cv": "m10_cv.pdf"
+    }
+}
